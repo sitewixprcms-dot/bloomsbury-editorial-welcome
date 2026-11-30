@@ -11,37 +11,28 @@ import {
   X,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import hero from "@/assets/heritage-interior.webp.asset.json";
-import library from "@/assets/private-library.webp.asset.json";
+import hero from "@/assets/home-bloomsbury-streetscape.png.asset.json";
+import audience from "@/assets/home-audience-photography.png.asset.json";
+import lily from "@/assets/team-lily.webp.asset.json";
 import fireplace from "@/assets/traditional-fireplace.webp.asset.json";
-import staircase from "@/assets/heritage-staircase.webp.asset.json";
+import rawaid from "@/assets/rawaid-khan-home-portrait.png.asset.json";
 import meeting from "@/assets/private-meeting-room.webp.asset.json";
+import monogram from "@/assets/bloomsbury-monogram.png.asset.json";
+import lockup from "@/assets/bloomsbury-logo-lockup.png.asset.json";
 
 const email = "mailto:enquiries@bloomsburyconsultancy.com";
 const futurePages = ["About", "For Individuals", "For Businesses", "FAQs"];
 
 export function Emblem({ size = 35 }: { size?: number }) {
   return (
-    <svg
+    <img
       className="emblem"
+      src={monogram.url}
       width={size}
-      height={size}
-      viewBox="0 0 40 40"
-      fill="none"
+      height={Math.round(size * 0.85)}
+      alt=""
       aria-hidden="true"
-    >
-      <path
-        d="M20 3 27 13 37 20 27 27 20 37 13 27 3 20 13 13Z"
-        stroke="currentColor"
-        strokeWidth=".8"
-      />
-      <path
-        d="m20 9 11 11-11 11L9 20Zm0-6v34M3 20h34M13 13l14 14m0-14L13 27"
-        stroke="currentColor"
-        strokeWidth=".7"
-      />
-      <path d="m20 15 5 5-5 5-5-5Z" stroke="currentColor" strokeWidth=".8" />
-    </svg>
+    />
   );
 }
 function Wordmark() {
@@ -138,10 +129,10 @@ export function Hero() {
       <img
         className="hero-photo"
         src={hero.url}
-        alt="Warmly lit heritage interior with oak panelling, a stone arch and a quiet seating area"
+        alt="A quiet Bloomsbury square at dusk, with warmly lit windows along a curved street"
         fetchPriority="high"
-        width={1672}
-        height={941}
+        width={1774}
+        height={887}
       />
       <div className="hero-content">
         <h1 id="hero-title">
@@ -171,12 +162,12 @@ export function WhoWeAre() {
   return (
     <section className="editorial-intro" aria-labelledby="who-we-are">
       <img
-        className="editorial-photo"
-        src={library.url}
-        alt="A private library and consultation table in warm natural light"
+        className="editorial-photo intro-photo"
+        src={lily.url}
+        alt="A person in dark tailoring standing at a tall sash window in a warmly lit room"
         loading="lazy"
-        width={764}
-        height={1024}
+        width={600}
+        height={900}
       />
       <div className="cream-panel intro-copy">
         <Emblem size={27} />
@@ -218,6 +209,15 @@ export function WhoWeHelp() {
   return (
     <section className="help-section" aria-labelledby="who-we-help">
       <SectionHeading id="who-we-help">Who we help</SectionHeading>
+      <div className="audience-band">
+        <img
+          src={audience.url}
+          alt="A floodlit stadium at dusk, a film camera trained on a lit room and a townhouse with glowing windows"
+          loading="lazy"
+          width={1920}
+          height={640}
+        />
+      </div>
       <div className="audience-grid">
         <article className="advisory-card audience-card">
           <UserRound className="line-icon" size={33} />
@@ -296,11 +296,11 @@ export function MeetYourAdviser() {
     <section className="adviser-section" aria-labelledby="meet-your-adviser">
       <img
         className="editorial-photo"
-        src={staircase.url}
-        alt="Carved stone arches and an antique lantern in a heritage stair hall"
+        src={rawaid.url}
+        alt="Rawaid Khan, Founder and Principal Adviser, seated in a wood-panelled room"
         loading="lazy"
-        width={652}
-        height={1199}
+        width={1121}
+        height={1403}
       />
       <div className="cream-panel adviser-copy">
         <h2 className="section-title" id="meet-your-adviser">
@@ -358,7 +358,15 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-top">
-        <Wordmark />
+        <Link to="/" className="footer-logo" aria-label="Bloomsbury Consultancy home">
+          <img
+            src={lockup.url}
+            width={92}
+            height={98}
+            alt="Bloomsbury Consultancy"
+            loading="lazy"
+          />
+        </Link>
         <nav className="footer-links" aria-label="Footer navigation">
           <Link to="/" className="nav-item">
             Home

@@ -101,6 +101,8 @@
   color: var(--foreground);
 }
 .emblem {
+  display: block;
+  object-fit: contain;
   color: var(--primary);
   flex-shrink: 0;
 }
@@ -194,6 +196,9 @@
   object-fit: cover;
   display: block;
 }
+.intro-photo {
+  object-position: center 38%;
+}
 .cream-panel {
   background: var(--secondary);
   color: var(--secondary-foreground);
@@ -238,6 +243,18 @@
 }
 .heading-rule h2 {
   font-size: 31px;
+}
+.audience-band {
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.audience-band img {
+  display: block;
+  width: 100%;
+  height: clamp(140px, 14vw, 250px);
+  object-fit: cover;
+  object-position: center 45%;
 }
 .audience-grid {
   display: grid;
@@ -309,7 +326,7 @@
   grid-template-columns: 45% 55%;
 }
 .adviser-section .editorial-photo {
-  object-position: center 40%;
+  object-position: center 16%;
 }
 .adviser-copy {
   padding: 42px 9% 44px;
@@ -341,6 +358,14 @@
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 25px;
   align-items: start;
+}
+.footer-logo {
+  display: block;
+  width: fit-content;
+}
+.footer-logo img {
+  display: block;
+  height: auto;
 }
 .footer-links {
   display: flex;
@@ -433,7 +458,7 @@
     font-size: 12px;
   }
   .hero-photo {
-    object-position: 62% center;
+    object-position: 82% center;
   }
   .hero-actions {
     flex-wrap: wrap;
