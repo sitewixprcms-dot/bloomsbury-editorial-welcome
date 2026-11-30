@@ -104,7 +104,7 @@ export function AboutPage() {
           loading="lazy"
         />
         <div className="cream-panel page-editorial-copy">
-          <Emblem size={30} />
+          <Emblem size={36} />
           <h2 className="section-title">Rawaid Khan</h2>
           <p className="adviser-name">Founder and Principal Adviser</p>
           <Paragraphs paragraphs={data.founder} />
@@ -190,7 +190,7 @@ export function ServicePage({ audienceType }: { audienceType: "individuals" | "b
         alt="A discreet private consultation room with oak panelling and warm lamplight"
       />
       <section className="cream-panel service-introduction page-band">
-        <Emblem size={30} />
+        <Emblem size={36} />
         <Paragraphs paragraphs={data.intro} />
         <nav className="service-jumps" aria-label="Services on this page">
           {data.jumpLabels.map((label, i) => (

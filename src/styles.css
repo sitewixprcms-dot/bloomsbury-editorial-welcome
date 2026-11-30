@@ -102,7 +102,9 @@
 }
 .emblem {
   display: block;
+  height: auto;
   object-fit: contain;
+  object-position: center;
   color: var(--primary);
   flex-shrink: 0;
 }
@@ -483,6 +485,9 @@
   .site-header {
     min-height: 75px;
     padding: 17px 6%;
+  }
+  .wordmark .emblem {
+    width: 34px;
   }
   .wordmark-name {
     font-size: 23px;

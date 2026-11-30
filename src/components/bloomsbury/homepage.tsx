@@ -29,13 +29,13 @@ const pages = [
   { label: "FAQs", to: "/faqs" },
 ] as const;
 
-export function Emblem({ size = 35 }: { size?: number }) {
+export function Emblem({ size = 36 }: { size?: number }) {
   return (
     <img
       className="emblem"
       src={monogram.url}
       width={size}
-      height={Math.round(size * 0.85)}
+      height={Math.round(size * 1.346)}
       alt=""
       aria-hidden="true"
     />
@@ -203,7 +203,7 @@ export function WhoWeAre() {
         height={900}
       />
       <div className="cream-panel intro-copy">
-        <Emblem size={27} />
+        <Emblem size={36} />
         <h2 id="who-we-are" className="section-title">
           Who we are
         </h2>
