@@ -19,6 +19,8 @@ import rawaid from "@/assets/rawaid-khan-home-portrait.png.asset.json";
 import meeting from "@/assets/private-meeting-room.webp.asset.json";
 import monogram from "@/assets/bloomsbury-monogram.png.asset.json";
 import lockup from "@/assets/bloomsbury-logo-lockup.png.asset.json";
+import logoMark from "@/assets/bloomsbury-logo-mark.png.asset.json";
+import logoWordmark from "@/assets/bloomsbury-logo-wordmark.png.asset.json";
 
 const email = "mailto:enquiries@bloomsburyconsultancy.com";
 const pages = [
@@ -44,11 +46,23 @@ export function Emblem({ size = 35 }: { size?: number }) {
 function Wordmark() {
   return (
     <Link to="/" className="wordmark" aria-label="Bloomsbury Consultancy home">
-      <Emblem size={39} />
-      <span className="min-w-0">
-        <span className="wordmark-name">BLOOMSBURY</span>
-        <span className="wordmark-sub">CONSULTANCY</span>
-      </span>
+      <img
+        className="wordmark-mark"
+        src={logoMark.url}
+        width={585}
+        height={784}
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        className="wordmark-type"
+        src={logoWordmark.url}
+        width={914}
+        height={135}
+        alt=""
+        aria-hidden="true"
+      />
+      <span className="sr-only">Bloomsbury Consultancy</span>
     </Link>
   );
 }

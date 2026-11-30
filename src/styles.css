@@ -106,16 +106,16 @@
   color: var(--primary);
   flex-shrink: 0;
 }
-.wordmark-name {
-  font-family: var(--font-serif);
-  font-size: 25px;
-  line-height: 1;
-}
-.wordmark-sub {
+.wordmark-mark {
   display: block;
-  font-size: 10px;
-  margin-top: 7px;
-  text-align: center;
+  height: 48px;
+  width: auto;
+  flex-shrink: 0;
+}
+.wordmark-type {
+  display: block;
+  height: 38px;
+  width: auto;
 }
 .desktop-nav {
   display: none;
@@ -440,8 +440,11 @@
     min-height: 75px;
     padding: 17px 6%;
   }
-  .wordmark-name {
-    font-size: 23px;
+  .wordmark-mark {
+    height: 38px;
+  }
+  .wordmark-type {
+    height: 29px;
   }
   .hero {
     min-height: 530px;
