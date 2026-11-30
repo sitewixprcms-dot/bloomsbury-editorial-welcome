@@ -1007,6 +1007,79 @@
     gap: 22px;
   }
 }
+@media (min-width: 1600px) {
+  .hero {
+    min-height: 600px;
+  }
+  .page-hero {
+    min-height: 440px;
+  }
+  .closing-banner {
+    min-height: 380px;
+  }
+  .editorial-intro {
+    grid-template-columns: 27% 46% 27%;
+    min-height: 500px;
+  }
+  .intro-copy,
+  .adviser-copy,
+  .conversation-copy,
+  .page-editorial-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .intro-copy {
+    padding: 48px 9%;
+  }
+  .intro-photo {
+    object-position: center 28%;
+  }
+  .audience-band img {
+    height: clamp(260px, 17vw, 320px);
+  }
+  .adviser-section {
+    grid-template-columns: 38% 62%;
+    min-height: 580px;
+  }
+  .adviser-section .editorial-photo {
+    object-position: center 8%;
+  }
+  .adviser-copy {
+    align-items: flex-start;
+    padding: 56px 10%;
+  }
+  .conversation-section {
+    min-height: 430px;
+  }
+  .conversation-copy {
+    align-items: flex-start;
+    padding: 50px 13%;
+  }
+  .conversation-section .editorial-photo {
+    object-position: center 62%;
+  }
+  .page-editorial {
+    grid-template-columns: 35% minmax(0, 65%);
+    min-height: 620px;
+  }
+  .founder-photo {
+    object-position: center 12%;
+  }
+  .page-editorial-copy {
+    padding: 56px 10%;
+  }
+  .approach-section {
+    min-height: 680px;
+  }
+  .approach-section > img {
+    object-position: center 45%;
+  }
+  .service-audience-image img {
+    height: clamp(280px, 18vw, 340px);
+    object-position: center 48%;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   .hero-content {
     animation: reveal 0.8s ease-out both;
