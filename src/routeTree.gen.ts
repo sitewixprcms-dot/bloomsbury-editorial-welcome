@@ -10,33 +10,102 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as FaqsRouteImport } from './routes/faqs'
+import { Route as ForBusinessesRouteImport } from './routes/for-businesses'
+import { Route as ForIndividualsRouteImport } from './routes/for-individuals'
+import { Route as MakeAnEnquiryRouteImport } from './routes/make-an-enquiry'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqsRoute = FaqsRouteImport.update({
+  id: '/faqs',
+  path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForBusinessesRoute = ForBusinessesRouteImport.update({
+  id: '/for-businesses',
+  path: '/for-businesses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForIndividualsRoute = ForIndividualsRouteImport.update({
+  id: '/for-individuals',
+  path: '/for-individuals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MakeAnEnquiryRoute = MakeAnEnquiryRouteImport.update({
+  id: '/make-an-enquiry',
+  path: '/make-an-enquiry',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/faqs': typeof FaqsRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-individuals': typeof ForIndividualsRoute
+  '/make-an-enquiry': typeof MakeAnEnquiryRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/faqs': typeof FaqsRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-individuals': typeof ForIndividualsRoute
+  '/make-an-enquiry': typeof MakeAnEnquiryRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/faqs': typeof FaqsRoute
+  '/for-businesses': typeof ForBusinessesRoute
+  '/for-individuals': typeof ForIndividualsRoute
+  '/make-an-enquiry': typeof MakeAnEnquiryRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/faqs'
+    | '/for-businesses'
+    | '/for-individuals'
+    | '/make-an-enquiry'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/faqs'
+    | '/for-businesses'
+    | '/for-individuals'
+    | '/make-an-enquiry'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/faqs'
+    | '/for-businesses'
+    | '/for-individuals'
+    | '/make-an-enquiry'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  FaqsRoute: typeof FaqsRoute
+  ForBusinessesRoute: typeof ForBusinessesRoute
+  ForIndividualsRoute: typeof ForIndividualsRoute
+  MakeAnEnquiryRoute: typeof MakeAnEnquiryRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +117,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faqs': {
+      id: '/faqs'
+      path: '/faqs'
+      fullPath: '/faqs'
+      preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-businesses': {
+      id: '/for-businesses'
+      path: '/for-businesses'
+      fullPath: '/for-businesses'
+      preLoaderRoute: typeof ForBusinessesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-individuals': {
+      id: '/for-individuals'
+      path: '/for-individuals'
+      fullPath: '/for-individuals'
+      preLoaderRoute: typeof ForIndividualsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/make-an-enquiry': {
+      id: '/make-an-enquiry'
+      path: '/make-an-enquiry'
+      fullPath: '/make-an-enquiry'
+      preLoaderRoute: typeof MakeAnEnquiryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  FaqsRoute: FaqsRoute,
+  ForBusinessesRoute: ForBusinessesRoute,
+  ForIndividualsRoute: ForIndividualsRoute,
+  MakeAnEnquiryRoute: MakeAnEnquiryRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

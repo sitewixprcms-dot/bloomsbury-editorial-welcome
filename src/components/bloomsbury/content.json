@@ -1,0 +1,223 @@
+{
+  "about": {
+    "title": "About",
+    "subtitle": "Clear judgement when several interests are at stake.",
+    "founder": [
+      "Rawaid Khan is a former barrister with a decade of experience in criminal advocacy, international criminal law and legal work for the United Nations.",
+      "At the Bar, Rawaid advised and represented people facing serious criminal allegations. His work with the United Nations included drafting parts of a judgment in proceedings concerning genocide and crimes against humanity. Both roles required him to examine complex evidence, distinguish what it supported from what remained uncertain and exercise judgement under pressure.",
+      "Today, Rawaid draws on that experience to advise individuals and businesses facing allegations, investigations or disputes, as well as clients who want to identify risks early or seek an independent view before an important decision.",
+      "Rawaid leads or directly oversees each engagement. Where a matter calls for additional expertise, Bloomsbury Consultancy can work alongside solicitors, forensic accountants and communications advisers, with the client’s authority and clear responsibilities agreed at the outset."
+    ],
+    "yasmin": [
+      "Yasmin brings over a decade of experience in investigations and evidence review. She examines records, compares accounts and builds timelines to identify what the evidence supports, where accounts differ and which questions could affect a client’s decision.",
+      "Her analysis supports Rawaid’s advice to individuals and businesses. On a live matter, she identifies questions that need answering before the client decides how to respond. On a controls review, she examines whether the records show that the agreed procedure was followed."
+    ],
+    "lily": [
+      "Lily brings over a decade of experience supporting private clients, including in reputation and crisis communications. She is the first point of contact for individuals and businesses and handles sensitive enquiries with care and discretion.",
+      "Lily arranges private consultations with Rawaid and coordinates the practical details throughout each engagement. She makes sure clients know what happens next and who to contact if their circumstances change."
+    ],
+    "approach": [
+      {
+        "title": "Establish the facts",
+        "text": "We begin with what you need to decide, what you want to achieve and when you need to act. We examine the information available and identify questions that could change your options."
+      },
+      {
+        "title": "Weigh the consequences",
+        "text": "We consider what each option means for your career, business, reputation or important relationships. We explain the trade-offs and give you a clear recommendation. You decide how to proceed."
+      },
+      {
+        "title": "Carry the decision through",
+        "text": "Within the scope we agree, we help you prepare for conversations, coordinate with your advisers and follow up on actions and deadlines as the matter develops."
+      }
+    ],
+    "advisers": [
+      "If your client needs help weighing the wider consequences of a decision or carrying out an agreed plan, you can contact us with their authority to discuss an introduction. We agree responsibilities at the outset. The client’s solicitor retains responsibility for legal advice and representation.",
+      "Bloomsbury neither pays nor receives referral fees."
+    ]
+  },
+  "services": {
+    "individuals": {
+      "title": "For Individuals",
+      "subtitle": "Private advice when your next decision matters",
+      "intro": [
+        "Bloomsbury Consultancy advises athletes, creators and other public figures facing allegations, investigations, disciplinary proceedings and disputes. We help you decide what to do first, prepare for important conversations and work out who needs to be involved.",
+        "You can also come to us for a review of your personal, professional and commercial affairs or retain us for ongoing advice as your circumstances change."
+      ],
+      "jumpLabels": ["Serious Matters", "Private Affairs Review", "Retained Private Advisory"],
+      "services": [
+        {
+          "title": "Response · Private Advisory for Serious Matters",
+          "fee": "Opening phase from £5,400 including VAT",
+          "paragraphs": [
+            "We start with the next decision you need to make and the time you have to make it. We examine the information available, weigh the advice you have received and recommend how to proceed. With your authority, we coordinate agreed actions with your solicitor, agent or management team.",
+            "Before work begins, we agree the fee and what the opening phase will cover. We can stay with you through to resolution, agreeing the scope and fee for each further phase with you in advance."
+          ],
+          "exampleTitle": "Fictional example · A club meeting in three days",
+          "example": "An athlete learns that a complaint has been made. Their club wants to meet in three days and a sponsor has asked for an update today. We would help the athlete identify what to clarify with their solicitor, decide how to respond to the sponsor and prepare for the club meeting. The opening phase could conclude with a discussion after the meeting to agree what needs to happen next."
+        },
+        {
+          "title": "Prevention · Private Affairs Review",
+          "fee": "£3,000 fixed fee including VAT",
+          "paragraphs": [
+            "We review your personal, professional and commercial affairs together to help you understand what is in order, what needs attention and which decisions are coming up. We look at your responsibilities, the commitments you have made and the plans you are considering. That might include an obligation you have yet to fulfil, an agreement approaching renewal or a business opportunity that affects your personal plans.",
+            "We begin with a conversation about your circumstances, then examine the relevant records. You receive a written assessment setting out what we have checked, any gaps or potential conflicts we have identified and what we recommend you address first. Where a question calls for legal, tax or other specialist advice, we explain what needs clarifying and who can help."
+          ],
+          "exampleTitle": "Fictional example · A review before an overseas move",
+          "example": "A creator planning to move overseas asks us to review their affairs before they settle on a date. We would look at their personal plans alongside their scheduled sponsor appearances and commitments to a new business venture. Our written assessment would identify any clashes, set out what to address before the move and flag questions for their solicitor or tax adviser."
+        },
+        {
+          "title": "Continuity · Retained Private Advisory",
+          "fee": "From £4,800 a month including VAT. Three-month initial term, then monthly. Minimum initial commitment £14,400 including VAT.",
+          "paragraphs": [
+            "When decisions keep coming, it helps to have an adviser who already knows your circumstances. We meet with you each month to review your priorities and advise you between meetings. We keep track of agreed commitments, flag decisions before deadlines approach and help you follow through.",
+            "Before the retainer begins, we agree what it covers, how much adviser time we reserve for you, how to reach us and when you can expect a reply. If a serious matter arises, we use any available time under your retainer for the initial work and agree any additional fee with you in advance."
+          ],
+          "exampleTitle": "Fictional example · Advice through a change of management",
+          "example": "A public figure who retains Bloomsbury decides to change management. Through our regular meetings, we already know which partnerships they want to continue and when those agreements come up for renewal. We would help the client decide who should speak to each partner during the handover. If a sponsor asked for an earlier decision between meetings, we could help the client weigh that request against the priorities we had already discussed."
+        }
+      ],
+      "advisers": "Your solicitor handles legal advice and representation. Your agent or manager may already be speaking with clubs, sponsors or brands. With your authority, we work alongside them so you can weigh their advice, make your decision and know who is responsible for each agreed action.",
+      "conversation": "Tell us briefly what you need help with and whether there is a deadline. Sensitive details can wait until we speak."
+    },
+    "businesses": {
+      "title": "For Businesses",
+      "subtitle": "Independent advice for owners and leadership teams",
+      "intro": [
+        "Bloomsbury Consultancy advises business owners and leadership teams in the UK and overseas. If you are facing suspected fraud, misconduct or a cross-border dispute, we help you decide what to do first. We examine the available records, explain what remains uncertain and help you weigh the consequences for your business and its commercial relationships.",
+        "You can also ask us to check whether an agreed business procedure is being followed or retain us for ongoing advice as new issues arise."
+      ],
+      "jumpLabels": [
+        "Business Response",
+        "Compliance & Controls Review",
+        "Retained Business Advisory"
+      ],
+      "services": [
+        {
+          "title": "Response · Disputes, Investigations & Business Response",
+          "fee": "Opening phase from £7,500 + VAT (£9,000 including UK VAT where applicable)",
+          "paragraphs": [
+            "You may need to decide what to tell staff about suspected misconduct, how to approach a commercial partner or whether to escalate a dispute while the facts are still emerging. We help you weigh your options, recommend how to proceed and prepare you for the conversations ahead. With your authority, we coordinate agreed actions with your solicitors, forensic accountants or other specialists.",
+            "Before work begins, we agree the fee and what the opening phase will cover. We can stay with you through to resolution, agreeing the scope and fee for each further phase with you in advance."
+          ],
+          "exampleTitle": "Fictional example · An overseas partner withholds payment",
+          "example": "An overseas partner has given conflicting reasons for withholding a significant payment. The owner wants to recover the money and relies on the partner for future supply. We would review the correspondence and payment records, clarify the options with the company’s solicitor and help the owner decide what to seek in the negotiation. The opening phase could take the owner through that discussion and a decision on what to do next."
+        },
+        {
+          "title": "Prevention · Compliance & Controls Review",
+          "fee": "£4,500 + VAT (£5,400 including UK VAT where applicable) for one defined review",
+          "paragraphs": [
+            "We test whether one agreed business procedure is being followed in practice.",
+            "Before work begins, we agree which process to examine, what should happen and which records we will sample. You receive written findings and a briefing on what the records show, where the process may have broken down and what we recommend you address first.",
+            "Where the review depends on interpreting a legal requirement, your solicitor can confirm the criteria for testing. We quote separately for broader testing or help implementing the recommendations."
+          ],
+          "exampleTitle": "Fictional example · Supplier payment approvals",
+          "example": "A company requires two approvals for payments above a set amount. We would check an agreed sample of supplier payments against the approval records. Our findings would distinguish between a confirmed missed approval and a payment for which the records are incomplete. The owners could then decide where the approval process or the record-keeping needs attention."
+        },
+        {
+          "title": "Continuity · Retained Business Advisory",
+          "fee": "From £6,000 + VAT a month (£7,200 including UK VAT where applicable), quoted by scope. Three-month initial term, then monthly. Minimum initial commitment £18,000 + VAT (£21,600 including UK VAT where applicable).",
+          "paragraphs": [
+            "When significant decisions arise regularly, it helps to have an adviser who already knows your business. We meet with your leadership team to review priorities, advise you between meetings and follow up on agreed actions. We help you assess emerging issues, weigh new commitments and decide when to involve a specialist. Periodic controls testing can form part of the engagement.",
+            "Before the retainer begins, we agree what it covers, how much adviser time we reserve for you, how often we meet and when you can expect a reply. If a separate Response engagement is needed, we use any available time under your retainer for the initial work and agree any additional fee with you in advance."
+          ],
+          "exampleTitle": "Fictional example · Expansion into a new market",
+          "example": "A business we advise regularly is appointing suppliers overseas while renegotiating an existing supply agreement. Through our meetings with leadership, we already know which commitments the business has made and when the agreement comes up for renewal. If a new supplier asks for a decision before those negotiations conclude, we can help the owner assess what the business can commit to, what needs clarifying and what can wait."
+        }
+      ],
+      "advisers": "Your solicitors advise on legal rights and obligations and handle representation. Forensic accountants and other specialists lead the work that falls within their expertise. We help you weigh their findings, decide how to proceed and follow through. We agree responsibilities at the outset and involve other advisers with your authority.",
+      "conversation": "Tell us briefly what your business is facing, your role and any deadline. Sensitive details can wait until we speak."
+    }
+  },
+  "faq": [
+    {
+      "title": "Getting started",
+      "items": [
+        {
+          "question": "Who do you advise?",
+          "answer": "We advise athletes, creators and other public figures, as well as business owners and leadership teams in the UK and overseas.",
+          "feeLinks": false
+        },
+        {
+          "question": "Can you help if a matter is already underway?",
+          "answer": "Yes. Tell us what stage it has reached, who is advising you and when you next need to act.",
+          "feeLinks": false
+        },
+        {
+          "question": "Can I come to you before a problem arises?",
+          "answer": "Yes. A Private Affairs Review looks across your personal, professional and commercial affairs to identify what needs attention. For businesses, a Compliance & Controls Review tests whether an agreed procedure is being followed.",
+          "feeLinks": false
+        },
+        {
+          "question": "Can you help with a cross-border matter?",
+          "answer": "Yes. We help you weigh the practical and commercial consequences and, with your authority, work with advisers in the countries involved.",
+          "feeLinks": false
+        }
+      ]
+    },
+    {
+      "title": "Advice and responsibilities",
+      "items": [
+        {
+          "question": "Who will lead my engagement?",
+          "answer": "Rawaid Khan, Founder and Principal Adviser, leads or directly oversees every engagement. We agree who is responsible for each part of the work before we begin.",
+          "feeLinks": false
+        },
+        {
+          "question": "Is Bloomsbury a law firm?",
+          "answer": "No. We provide independent strategic advice and practical support. Your solicitor handles legal advice and representation, and we can work alongside them with your authority.",
+          "feeLinks": false
+        },
+        {
+          "question": "Will you stay involved through to resolution?",
+          "answer": "Yes, if that is what we agree with you. We set out what the opening phase covers and agree the scope and fee for each further phase in advance.",
+          "feeLinks": false
+        },
+        {
+          "question": "Can you take my faith into account?",
+          "answer": "Yes. If you are a Muslim client, tell us how you would like us to take your faith into account in the decision you face. With your agreement, we can work alongside a religious adviser you trust.",
+          "feeLinks": false
+        }
+      ]
+    },
+    {
+      "title": "Fees and scope",
+      "items": [
+        {
+          "question": "How are fees agreed?",
+          "answer": "Reviews have a fixed fee. We quote for live matters by phase and agree a monthly fee for ongoing advice. We confirm the scope, fees, applicable VAT and agreed expenses in writing before work begins.",
+          "feeLinks": true
+        },
+        {
+          "question": "How do retainers work?",
+          "answer": "Retainers run for an initial three months, then continue monthly. We agree what is covered, how much adviser time we reserve for you, how to reach us and when to expect a reply.",
+          "feeLinks": false
+        },
+        {
+          "question": "What if a new issue arises or more work is needed?",
+          "answer": "We agree any additional work and fee with you in advance. If you have a retainer, we use any available time under it for the initial work.",
+          "feeLinks": false
+        }
+      ]
+    },
+    {
+      "title": "Sensitive information",
+      "items": [
+        {
+          "question": "What should I share in my first enquiry?",
+          "answer": "A brief outline and any deadline are enough. For a business enquiry, include the business name and your role. Sensitive details can wait until we speak.",
+          "feeLinks": false
+        },
+        {
+          "question": "How do you handle sensitive information?",
+          "answer": "We discuss what information we need and what you authorise us to share with other advisers. Our Privacy Notice explains how we handle personal information.",
+          "feeLinks": false
+        },
+        {
+          "question": "Is what I share protected by legal privilege?",
+          "answer": "If privilege is a concern, speak to your solicitor before sharing sensitive details with us. With your authority, we can discuss the proposed work with them.",
+          "feeLinks": false
+        }
+      ]
+    }
+  ]
+}

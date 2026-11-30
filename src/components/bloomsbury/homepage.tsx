@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import {
   ArrowRight,
   BriefcaseBusiness,
@@ -21,7 +21,13 @@ import monogram from "@/assets/bloomsbury-monogram.png.asset.json";
 import lockup from "@/assets/bloomsbury-logo-lockup.png.asset.json";
 
 const email = "mailto:enquiries@bloomsburyconsultancy.com";
-const futurePages = ["About", "For Individuals", "For Businesses", "FAQs"];
+const pages = [
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "For Individuals", to: "/for-individuals" },
+  { label: "For Businesses", to: "/for-businesses" },
+  { label: "FAQs", to: "/faqs" },
+] as const;
 
 export function Emblem({ size = 35 }: { size?: number }) {
   return (
@@ -46,13 +52,27 @@ function Wordmark() {
     </Link>
   );
 }
-function FutureLink({
+export function FutureLink({
   children,
   className = "",
 }: {
   children: React.ReactNode;
   className?: string;
 }) {
+  const destination = {
+    "Explore advice for individuals": "/for-individuals",
+    "Explore advice for businesses": "/for-businesses",
+    "About Rawaid and the team": "/about",
+  } as const;
+  const label = Array.isArray(children) ? children[0] : children;
+  const to =
+    typeof label === "string" ? destination[label.trim() as keyof typeof destination] : undefined;
+  if (to)
+    return (
+      <Link to={to} className={className}>
+        {children}
+      </Link>
+    );
   return (
     <span
       role="link"
@@ -65,29 +85,32 @@ function FutureLink({
     </span>
   );
 }
-function EnquiryButton({ outline = false }: { outline?: boolean }) {
+export function EnquiryButton({ outline = false }: { outline?: boolean }) {
   return (
     <Button variant={outline ? "editorialOutline" : "editorial"} asChild>
-      <a href={email}>
+      <Link to="/make-an-enquiry">
         Make an Enquiry <ArrowRight size={13} />
-      </a>
+      </Link>
     </Button>
   );
 }
 export function Header() {
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
   return (
     <>
       <header className="site-header">
         <Wordmark />
         <nav className="desktop-nav" aria-label="Main navigation">
-          <Link to="/" className="nav-item active" aria-current="page">
-            Home
-          </Link>
-          {futurePages.map((page) => (
-            <FutureLink key={page} className="nav-item">
-              {page}
-            </FutureLink>
+          {pages.map((page) => (
+            <Link
+              key={page.to}
+              to={page.to}
+              className={`nav-item ${pathname === page.to ? "active" : ""}`}
+              aria-current={pathname === page.to ? "page" : undefined}
+            >
+              {page.label}
+            </Link>
           ))}
         </nav>
         <div className="header-enquiry">
@@ -107,16 +130,22 @@ export function Header() {
       </header>
       {open && (
         <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
-          <Link to="/" className="nav-item active" onClick={() => setOpen(false)}>
-            Home
-          </Link>
-          {futurePages.map((page) => (
-            <FutureLink key={page} className="nav-item">
-              {page}
-            </FutureLink>
+          {pages.map((page) => (
+            <Link
+              key={page.to}
+              to={page.to}
+              className={`nav-item ${pathname === page.to ? "active" : ""}`}
+              onClick={() => setOpen(false)}
+            >
+              {page.label}
+            </Link>
           ))}
           <div>
-            <EnquiryButton outline />
+            <Button variant="editorialOutline" asChild>
+              <Link to="/make-an-enquiry" onClick={() => setOpen(false)}>
+                Make an Enquiry <ArrowRight size={13} />
+              </Link>
+            </Button>
           </div>
         </nav>
       )}
@@ -147,11 +176,15 @@ export function Hero() {
           investigations and disputes.
         </p>
         <div className="hero-actions">
-          <Button variant="editorial" aria-disabled="true" title="Page not yet available">
-            For Individuals <ArrowRight />
+          <Button variant="editorial" asChild>
+            <Link to="/for-individuals">
+              For Individuals <ArrowRight />
+            </Link>
           </Button>
-          <Button variant="editorialOutline" aria-disabled="true" title="Page not yet available">
-            For Businesses <ArrowRight />
+          <Button variant="editorialOutline" asChild>
+            <Link to="/for-businesses">
+              For Businesses <ArrowRight />
+            </Link>
           </Button>
         </div>
       </div>
@@ -368,17 +401,14 @@ export function Footer() {
           />
         </Link>
         <nav className="footer-links" aria-label="Footer navigation">
-          <Link to="/" className="nav-item">
-            Home
-          </Link>
-          {futurePages.map((page) => (
-            <FutureLink className="nav-item" key={page}>
-              {page}
-            </FutureLink>
+          {pages.map((page) => (
+            <Link className="nav-item" key={page.to} to={page.to}>
+              {page.label}
+            </Link>
           ))}
-          <a className="nav-item" href={email}>
+          <Link className="nav-item" to="/make-an-enquiry">
             Make an Enquiry
-          </a>
+          </Link>
         </nav>
       </div>
       <div className="footer-contact">
@@ -400,7 +430,6 @@ export function Footer() {
 export function Homepage() {
   return (
     <>
-      <Header />
       <main>
         <Hero />
         <WhoWeAre />
@@ -409,7 +438,6 @@ export function Homepage() {
         <MeetYourAdviser />
         <PrivateConversation />
       </main>
-      <Footer />
     </>
   );
 }

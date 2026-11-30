@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796010380265,
+      "tag": "0000_create_enquiry_submissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796010409621,
+      "tag": "0001_align_enquiry_business_fields",
+      "breakpoints": true
+    }
+  ]
+}

@@ -35,5 +35,7 @@ use the editor.
 
 - Keep the homepage composed of reusable editorial sections in a browser-safe component module; the index route owns its page metadata.
 - Centralise visual styling in src/styles.css and CTA variants in the shared Button so the reference design stays consistent.
-- Future navigation remains explicitly unavailable until its pages are commissioned; enquiry CTAs use the verified email rather than an unrequested form.
+- Render the shared header and footer once in the root layout; commissioned pages use typed navigation so all pages keep the same shell.
+- Keep official page content in a browser-safe content module and reuse editorial page sections to preserve the established design.
+- Enquiry submissions use a validated public server function, CSRF middleware and a private RLS-enabled table; visitors never receive stored enquiries.
 - Serve optimised photography through imported Lovable asset pointers to keep binary media out of the repository.
