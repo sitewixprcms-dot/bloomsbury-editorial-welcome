@@ -394,8 +394,8 @@ export function Footer() {
         <Link to="/" className="footer-logo" aria-label="Bloomsbury Consultancy home">
           <img
             src={lockup.url}
-            width={92}
-            height={98}
+            width={112}
+            height={119}
             alt="Bloomsbury Consultancy"
             loading="lazy"
           />
@@ -406,18 +406,18 @@ export function Footer() {
               {page.label}
             </Link>
           ))}
-          <Link className="nav-item" to="/make-an-enquiry">
+          <Link className="nav-item footer-enquiry-link" to="/make-an-enquiry">
             Make an Enquiry
           </Link>
         </nav>
-      </div>
-      <div className="footer-contact">
-        <a className="footer-email" href={email}>
-          enquiries@bloomsburyconsultancy.com
-        </a>
-        <div className="footer-socials">
-          <FutureLink>LinkedIn</FutureLink>
-          <FutureLink>Instagram</FutureLink>
+        <div className="footer-contact">
+          <a className="footer-email" href={email}>
+            enquiries@bloomsburyconsultancy.com
+          </a>
+          <div className="footer-socials">
+            <FutureLink>LinkedIn</FutureLink>
+            <FutureLink>Instagram</FutureLink>
+          </div>
         </div>
       </div>
       <div className="footer-bottom">
