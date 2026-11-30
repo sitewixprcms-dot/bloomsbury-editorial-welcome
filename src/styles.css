@@ -85,7 +85,7 @@
 }
 .site-header {
   min-height: 88px;
-  padding: 18px 5.5%;
+  padding: 17px 5.5%;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -96,9 +96,15 @@
 .wordmark {
   display: flex;
   align-items: center;
-  gap: 13px;
+  gap: 15px;
   width: fit-content;
   color: var(--foreground);
+}
+.wordmark-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
 }
 .emblem {
   display: block;
@@ -109,29 +115,59 @@
   flex-shrink: 0;
 }
 .wordmark-name {
+  display: block;
   font-family: var(--font-serif);
-  font-size: 25px;
+  font-size: 24px;
+  font-weight: 500;
   line-height: 1;
+  letter-spacing: 0.075em;
 }
 .wordmark-sub {
   display: block;
-  font-size: 10px;
-  margin-top: 7px;
-  text-align: center;
+  margin-top: 8px;
+  font-size: 8px;
+  line-height: 1;
+  letter-spacing: 0.32em;
+  text-align: left;
 }
 .desktop-nav {
   display: none;
   align-items: center;
-  gap: 30px;
+  gap: 32px;
 }
 .nav-item {
   font-size: 11px;
   color: var(--muted-foreground);
   transition: color 0.2s;
 }
+.desktop-nav .nav-item {
+  position: relative;
+  padding: 12px 0;
+  font-size: 12px;
+  letter-spacing: 0.025em;
+}
+.desktop-nav .nav-item::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  height: 1px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.2s;
+}
+.desktop-nav .nav-item:hover::after,
+.desktop-nav .nav-item.active::after {
+  transform: scaleX(1);
+}
 .nav-item:hover,
 .nav-item.active {
   color: var(--foreground);
+}
+.desktop-nav .nav-item.active {
+  color: var(--primary);
 }
 .future-link {
   cursor: default;
@@ -457,6 +493,11 @@
   .header-enquiry {
     justify-self: end;
   }
+  .header-enquiry a {
+    padding-right: 22px;
+    padding-left: 22px;
+    letter-spacing: 0.12em;
+  }
   .menu-toggle {
     display: none;
   }
@@ -483,14 +524,35 @@
     min-height: 0;
   }
   .site-header {
-    min-height: 75px;
-    padding: 17px 6%;
+    min-height: 76px;
+    padding: 14px 6%;
+  }
+  .wordmark {
+    gap: 12px;
   }
   .wordmark .emblem {
-    width: 34px;
+    width: 32px;
   }
   .wordmark-name {
-    font-size: 23px;
+    font-size: 21px;
+    letter-spacing: 0.065em;
+  }
+  .wordmark-sub {
+    margin-top: 7px;
+    font-size: 7px;
+    letter-spacing: 0.29em;
+  }
+  .menu-toggle {
+    justify-self: end;
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: var(--foreground);
+  }
+  .mobile-nav .nav-item {
+    font-size: 12px;
+    letter-spacing: 0.035em;
   }
   .hero {
     min-height: 530px;

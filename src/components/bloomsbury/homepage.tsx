@@ -45,7 +45,7 @@ function Wordmark() {
   return (
     <Link to="/" className="wordmark" aria-label="Bloomsbury Consultancy home">
       <Emblem size={39} />
-      <span className="min-w-0">
+      <span className="wordmark-copy">
         <span className="wordmark-name">BLOOMSBURY</span>
         <span className="wordmark-sub">CONSULTANCY</span>
       </span>
