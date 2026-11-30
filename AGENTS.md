@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Application structure
+
+- Keep the homepage composed of reusable editorial sections in a browser-safe component module; the index route owns its page metadata.
+- Centralise visual styling in src/styles.css and CTA variants in the shared Button so the reference design stays consistent.
+- Future navigation remains explicitly unavailable until its pages are commissioned; enquiry CTAs use the verified email rather than an unrequested form.
+- Serve optimised photography through imported Lovable asset pointers to keep binary media out of the repository.
